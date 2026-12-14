@@ -20,7 +20,6 @@ O projeto possui as seguintes páginas:
 - **História:** conteúdo sobre a origem, fundação e desenvolvimento do município.
 - **Serviços:** informações sobre serviços disponíveis na cidade.
 - **Tabela:** organização de informações como horários, preços e endereços.
-- **Contato:** formulário para envio de sugestões e mensagens.
 
 ## Tecnologias utilizadas
 
