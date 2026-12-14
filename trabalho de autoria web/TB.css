@@ -49,26 +49,51 @@ header h1 {
   margin-bottom: 0.8rem;
 }
 
-.barra-navegacao {
+
+
+.cabecalho {
+  background-color: #023e8a;
+  color: white;
+  text-align: center;
+}
+
+
+.titulo-site {
+  padding: 35px 15px;
+}
+
+.titulo-site h1 {
+  font-size: 32px;
+  margin-bottom: 10px;
+}
+
+.titulo-site p {
+  font-size: 17px;
+  color: #caf0f8;
+}
+
+
+.barra_navegacao {
+  background-color: #0077b6;
+  padding: 15px;
   display: flex;
   justify-content: center;
-  gap: 1rem;
   flex-wrap: wrap;
+  gap: 10px;
 }
 
-.barra-navegacao a {
-  color: rgba(255, 255, 255, 0.9);
+.barra_navegacao a {
+  color: white;
   text-decoration: none;
-  font-weight: 600;
-  padding: 0.5rem 1.2rem;
-  border-radius: 20px;
+  padding: 10px 15px;
+  border-radius: 6px;
+  font-weight: bold;
+  transition: 0.3s;
 }
 
-.barra-navegacao a:hover,
-.barra-navegacao a.active {
-  background-color: var(--accent);
-  color: #fff;
-  transform: translateY(-2px);
+.barra_navegacao a:hover {
+  background-color: white;
+  color: #f3ac12;
 }
 
 
@@ -188,9 +213,58 @@ a:hover {
 }
 
 footer {
-  background-color: #0f172a;
-  color: #94a3b8;
+  background-color: #023e8a;
+  color: white;
   text-align: center;
-  padding: 1.5rem;
-  font-size: 0.9rem;
+  padding: 20px;
+  margin-top: 40px;
+}
+.pagina-historia section img {
+  width: 80%;
+  max-width: 600px;
+  height: 300px;
+  object-fit: cover;
+  display: block;
+  margin: 20px auto;
+  border-radius: 10px;
+  border: 2px solid #0077b6;
+}
+
+
+.pagina-historia section img {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  cursor: pointer;
+}
+
+.pagina-historia section img:hover {
+  transform: scale(1.05);
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+}
+
+.pagina-bem-vindo section img {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  cursor: pointer;
+}
+
+.pagina-bem-vindo section img:hover {
+  transform: scale(1.05);
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+}
+
+
+.voltar-topo {
+  display: block;
+  width: fit-content;
+  margin: 30px auto;
+  padding: 12px 20px;
+  background-color: #0077b6;
+  color: white;
+  text-decoration: none;
+  border-radius: 8px;
+  transition: 0.3s;
+}
+
+.voltar-topo:hover {
+  background-color: #023e8a;
+  transform: translateY(-3px);
 }
